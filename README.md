@@ -7,12 +7,6 @@ A responsive personal portfolio website built using **HTML, CSS, and JavaScript*
 ## 🌐 Live Demo
 👉 https://priya-webdev-portfolio.netlify.app
 
----
-
-## 📸 Preview
-*(Add screenshot here later for better presentation)*
-
----
 
 ## 🚀 Features
 - Fully responsive design (mobile-friendly)
